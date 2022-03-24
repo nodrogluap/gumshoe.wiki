@@ -1,0 +1,1 @@
+Gumshoe is not meant to serve as a standalone package, but, rather, an accompanying piece of software to Sleuth that provides a powerful set of tools to assist in bulk quantification, various statistical calculations, and other tools.
