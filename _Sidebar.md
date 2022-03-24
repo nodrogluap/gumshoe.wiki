@@ -3,4 +3,4 @@
   * [Kallisto Installation](https://github.com/nodrogluap/gumshoe/wiki/Kallisto-Installation)
   * [Sleuth Installation](https://github.com/nodrogluap/gumshoe/wiki/Sleuth-Installation)
   * [Gumshoe Installation](https://github.com/nodrogluap/gumshoe/wiki/Gumshoe-Installation)
-* [Tutorial](https://github.com/bbuchfink/diamond/wiki/1.-Tutorial)
+* [Tutorial](https://github.com/nodrogluap/gumshoe/wiki/Tutorial)
