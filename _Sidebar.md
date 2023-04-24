@@ -3,4 +3,6 @@
   * [Kallisto Installation](https://github.com/nodrogluap/gumshoe/wiki/2.-Kallisto-Installation)
   * [Sleuth Installation](https://github.com/nodrogluap/gumshoe/wiki/3.-Sleuth-Installation)
   * [Gumshoe Installation](https://github.com/nodrogluap/gumshoe/wiki/4.-Gumshoe-Installation)
-* [Tutorial](https://github.com/nodrogluap/gumshoe/wiki/5.-Tutorial)
+* [Tutorials](https://github.com/nodrogluap/gumshoe/wiki/5.-Tutorial)
+  * [Gumshoe Functions](https://github.com/nodrogluap/gumshoe/wiki/6.-Gumshoe-Functions)
+  * [Pseudo-Bulk Analysis](https://github.com/nodrogluap/gumshoe/wiki/7.-Pseudo-Bulk-Analysis)
