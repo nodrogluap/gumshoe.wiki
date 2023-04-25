@@ -5,4 +5,4 @@
   * [Gumshoe Installation](https://github.com/nodrogluap/gumshoe/wiki/4.-Gumshoe-Installation)
 * [Tutorials](https://github.com/nodrogluap/gumshoe/wiki/5.-Tutorial)
   * [Gumshoe Functions](https://github.com/nodrogluap/gumshoe/wiki/6.-Gumshoe-Functions)
-  * [Pseudo-Bulk Analysis](https://github.com/nodrogluap/gumshoe/wiki/7.-Pseudo-Bulk-Analysis)
+  * [Pseudo-Bulk Analysis](https://github.com/nodrogluap/gumshoe/wiki/7.-Pseudo-Bulk-Analysis-Using-Additional-Gumshoe-Functions)
