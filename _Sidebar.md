@@ -6,3 +6,4 @@
 * [Tutorials](https://github.com/nodrogluap/gumshoe/wiki/5.-Tutorial)
   * [Gumshoe Functions](https://github.com/nodrogluap/gumshoe/wiki/6.-Gumshoe-Functions)
   * [Pseudo-Bulk Analysis](https://github.com/nodrogluap/gumshoe/wiki/7.-Pseudo-Bulk-Analysis-Using-Additional-Gumshoe-Functions)
+  * [Single-Cell Analysis] (https://github.com/nodrogluap/gumshoe/wiki/8.-Single-Cell-Analysis-With-Gumshoe)
